@@ -109,4 +109,4 @@ temps. `scripts\app-test.ps1` n'envoie que des messages aux fenêtres de test.
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Laurent Mazollier.
+[GNU GPL v3](LICENSE) © 2026 Laurent Mazollier.
